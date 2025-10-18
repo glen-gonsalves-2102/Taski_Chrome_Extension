@@ -1,0 +1,31 @@
+{
+  "name": "Taski",
+  "version": "1.0.0",
+  "description": "Taski is where you can manage your daily tasks, set reminders, manage your daily expenses and save your password encrypted from",
+  "manifest_version": 3,
+  "author": [
+    {"name" : "Prashik Gamre"},
+    {"name" : "Glen Gonsalves"},
+    {"name" : "Sumit Sawant"},
+    {"name" : "Ayush Nalawade"}
+  ],
+  "permissions" : [ 
+    "alarms",
+    "notifications", 
+    "scripting",
+    "tabs",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type" : "module"
+  },
+  "action":{
+      "default_popup": "index.html",
+      "default_title": "Taski",
+      "default_icon" : {
+        "16" : "logo192.png",
+        "128" : "logo512.png"
+      }
+  }
+}
